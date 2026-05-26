@@ -36,7 +36,6 @@ def scrape_url(url :str)-> str:
         return f"Could not scrape URL: {str(e)}"
     
 
-print(scrape_url.invoke('https://www.hindustantimes.com/world-news/trump-hints-iran-war-could-end-soon-as-hormuz-standoff-chokes-oil-flows-101776248148417.html'))
 
 
 
