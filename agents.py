@@ -8,7 +8,7 @@ from dotenv import load_dotenv
 load_dotenv()
 
 
-llm = ChatGroq(model = "'openai/gpt-oss-20b'",temperature=0)
+llm = ChatGroq(model = "openai/gpt-oss-20b",temperature=0)
 
 def build_search_agent():
     return create_agent(model = llm, tools = [web_search])
